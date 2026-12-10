@@ -1,0 +1,7 @@
+id,name,category,price,quantity,in_stock,added_date,notes
+1,Laptop,Electronics,899.99,5,true,2026-01-15,
+2,Wireless Mouse,Electronics,24.50,40,true,2026-02-03,Bluetooth 5.0
+3,Office Chair,Furniture,149.00,0,false,2025-11-20,"Out of stock, restock in March"
+4,Notebook A5,Stationery,3.20,250,true,2026-03-10,
+5,"Desk Lamp ""Bright""",Furniture,39.90,12,true,2026-04-01,"LED, 3 brightness levels"
+6,USB-C Cable,Electronics,9.99,120,true,2026-05-22,1 m length
