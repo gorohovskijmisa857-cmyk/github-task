@@ -1,8 +1,8 @@
 with open('example.csv') as file:
-    l=list() #l = []
-    file.readline()
-    for row in file.readlines():
-        print(row .split(',')[1])
-        l.append(row .split(',')[1])
+    with open('output.txt', mode='w') as out_file:
 
-    print(l)
+        file.readline()
+        for row in file.readlines():
+            print(row .split(',')[1])
+            out_file.write(row.split(',')[1])
+            out_file.write('\n')
